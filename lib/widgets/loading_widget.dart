@@ -1,0 +1,22 @@
+import 'package:flutter/material.dart';
+import '../theme/app_colors.dart';
+
+class LoadingWidget extends StatelessWidget {
+  const LoadingWidget({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    return const Center(
+      child: SizedBox(
+        width: 50,
+        height: 50,
+        child: CircularProgressIndicator(
+          strokeWidth: 4,
+          valueColor: AlwaysStoppedAnimation<Color>(
+            AppColors.primary,
+          ),
+        ),
+      ),
+    );
+  }
+}
